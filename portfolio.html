@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Portfolio</title>
+		<link href="./css/main.css" rel="stylesheet" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+	</head>
+	<body>
+		<body>
+		<header class="header">
+			<div class="container header__container">
+				<div class="header__wrapper">
+					<a href="index.html" class="logo" data-aos="zoom-in-right"
+						>Web<span class="logo__span logo__span--header">Studio</span></a
+					>
+					<nav class="header__navigation" data-aos="zoom-in-down">
+						<label for="toggle">
+							<span class="header__burger-button"></span>
+						</label>
+						<ul class="header__navigation-list">
+							<li class="header__navigation-item">
+								<a
+									href="index.html"
+									class="header__navigation-link header__navigation-link animation"
+									>Студія</a
+								>
+							</li>
+							<li class="header__navigation-item">
+								<a
+									href="portfolio.html"
+									class="header__navigation-link--portfolio-current  animation"
+									>Портфоліо</a
+								>
+							</li>
+							<li class="header__navigation-item">
+								<a href="" class="header__navigation-link animation"
+									>Контакти</a
+								>
+							</li>
+						</ul>
+					</nav>
+				</div>
+				<ul class="header__list">
+					<li class="header__item">
+						<a href="mailto:@devstudio.com" class="header__link animation"
+							><svg class="header__icon">
+								<use href="./images/symbol-defs.svg#icon-gmail"></use></svg
+							>info@devstudio.com</a
+						>
+					</li>
+					<li class="header__item">
+						<a href="tel:+380961111111" class="header__link animation"
+							><svg class="header__icon">
+								<use href="./images/symbol-defs.svg#icon-smartphone"></use></svg
+							>+38 096 111 11 11</a
+						>
+					</li>
+				</ul>
+				<ul class="header__info-list">
+					<li class="header__info-item">+38 096 111 11 11</li>
+					<li class="header__info-item">info@devstudio.com</li>
+				</ul>
+				<ul class="header__sm-list">
+					<li class="header__sm-item">Instagram</li>
+					<li class="header__sm-item">Twitter</li>
+					<li class="header__sm-item">Facebook</li>
+					<li class="header__sm-item">LinkedIn</li>
+				</ul>
+			</div>
+		</header>
+
+		<!-- --------- -->
+		<main class="main">
+			<section class="category">
+				<div class="container">
+					<ul class="category__list" >
+						<li class="category__item">
+							<button type="button" class="category__button animation">
+								Усі
+							</button>
+						</li>
+						<li class="category__item">
+							<button type="button" class="category__button animation">
+								Веб-сайти
+							</button>
+						</li>
+						<li class="category__item">
+							<button type="button" class="category__button animation">
+								Додатки
+							</button>
+						</li>
+						<li class="category__item">
+							<button type="button" class="category__button animation">
+								Дизайн
+							</button>
+						</li>
+						<li class="category__item">
+							<button type="button" class="category__button animation">
+								Маркетинг
+							</button>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="portfolio">
+				<div class="container portfolio__container">
+					<ul class="portfolio__list">
+            <li class="portfolio__item  animation" >
+              <a href="" class="portfolio__link">
+               <div class="portfolio-overlay__wrapper">
+                 <div class="portfolio__overlay animation"><p class="portfolio__description">Ресурс пропонує комплексні пропозиції
+                    з різним рівнем
+                    функціоналу та сервісів. Все це дозволить 
+                    відвідувачу отримати вичерпні відомості про 
+                    компанію чи приватну особу.</p>
+                   </div>
+               </div>
+					<picture>
+						 <source
+							srcset="images/desktop/laptop-desktop.jpg 1x, images/desktop@2x/laptop-desktop@2x.jpg 2x"
+							media="(min-width: 1200px)"
+						 	>
+						 <source
+						 	srcset="images/tablet/laptop-tablet.jpg 1x, images/tablet@2x/laptop-tablet@2x.jpg  2x"
+							media="(min-width: 768px)"
+						 	>
+               	 <img
+                 	 	src="images/mobile/laptop-mobile.jpg"
+                 	 	alt="Laptop on a white background"
+                 	 	class="portfolio__image"
+							/>
+					</picture>
+                <div class="portfolio__item-container">
+                  <h3 class="portfolio__title">Технокряк</h3>
+                  <p class="portfolio__subtitle">Веб-сайт</p>
+                </div>
+              </a>
+            </li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/basketball-desktop.jpg 1x, images/desktop@2x/basketball-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/basketball-tablet.jpg 1x, images/tablet@2x/basketball-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/basketball-mobile.jpg"
+                 				 	alt="Basketball"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">
+										Постер New Orlean vs Golden Star
+									</h3>
+									<p class="portfolio__subtitle">Дизайн</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/seafood-desktop.jpg 1x, images/desktop@2x/seafood-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/seafood-tablet.jpg 1x, images/tablet@2x/seafood-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/seafood-mobile.jpg"
+                 				 	alt="seafood"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Ресторан Seafood</h3>
+									<p class="portfolio__subtitle">Додаток</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/headphones-desktop.jpg 1x, images/desktop@2x/headphones-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/headphones-tablet.jpg 1x, images/tablet@2x/headphones-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/headphones-mobile.jpg"
+                 				 	alt="headphones"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Проєкт Prime</h3>
+									<p class="portfolio__subtitle">Маркетинг</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/blocks-desktop.jpg 1x, images/desktop@2x/blocks-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/blocks-tablet.jpg 1x, images/tablet@2x/blocks-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/blocks-mobile.jpg"
+                 				 	alt="blocks"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Прооєкт</h3>
+									<p class="portfolio__subtitle">Додаток</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/monitor-desktop.jpg 1x, images/desktop@2x/monitor-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/monitor-tablet.jpg 1x, images/tablet@2x/monitor-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/monitor-mobile.jpg"
+                 				 	alt="monitor"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">
+										inspiration has no borders
+									</h3>
+									<p class="portfolio__subtitle">Веб-сайт</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/leaflet-desktop.jpg 1x, images/desktop@2x/leaflet-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/leaflet-tablet.jpg 1x, images/tablet@2x/leaflet-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/leaflet-mobile.jpg"
+                 				 	alt="leaflet"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Видання Limited Edition</h3>
+									<p class="portfolio__subtitle">Дизайн</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="portfolio__description">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/coupon-desktop.jpg 1x, images/desktop@2x/coupon-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/coupon-tablet.jpg 1x, images/tablet@2x/coupon-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/coupon-mobile.jpg"
+                 				 	alt="coupon"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Проєкт LAB</h3>
+									<p class="portfolio__subtitle">Маркетинг</p>
+								</div>
+							</a>
+						</li>
+						<li
+							class="portfolio__item animation"
+						>
+							<a href="" class="portfolio__link">
+								<div class="portfolio-overlay__wrapper">
+									<div class="portfolio__overlay animation">
+										<p class="">
+											Ресурс пропонує комплексні пропозиції з різним рівнем
+											функціоналу та сервісів. Все це дозволить відвідувачу
+											отримати вичерпні відомості про компанію чи приватну
+											особу.
+										</p>
+									</div>
+								</div>
+								<picture>
+									 <source
+										srcset="images/desktop/business-desktop.jpg 1x, images/desktop@2x/business-desktop@2x.jpg 2x"
+										media="(min-width: 1200px)"
+									 	>
+									 <source
+									 	srcset="images/tablet/business-tablet.jpg 1x, images/tablet@2x/business-tablet@2x.jpg  2x"
+										media="(min-width: 768px)"
+									 	>
+               				 <img
+               			  	 	src="images/mobile/business-mobile.jpg"
+                 				 	alt="business"
+                 				 	class="portfolio__image"
+										/>
+								</picture>
+								<div class="portfolio-item__container">
+									<h3 class="portfolio__title">Growing Business</h3>
+									<p class="portfolio__subtitle">Додаток</p>
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</section>
+		</main>
+
+				<footer class="footer">
+			<div class="container footer__container">
+				<div class="footer__wrapper-left">
+					<div class="footer__address-wrapper">
+						<a href="index.html" class="logo"
+							>Web<span class="logo__span logo__span--footer">Studio</span></a
+						>
+						<address class="footer__address">
+							<ul class="footer__address-list">
+								<li class="footer__address-item">
+									м. Київ, пр-т Лесі Українки, 26
+								</li>
+								<li class="footer__address-item">
+									<a href="mailto:@devstudio.com" class="footer__address-link"
+										>info@devstudio.com</a
+									>
+								</li>
+								<li class="footer__address-item">
+									<a href="tel:+380961111111" class="footer__address-link"
+										>+38 096 111 11 11</a
+									>
+								</li>
+							</ul>
+						</address>
+					</div>
+					<div class="footer__wrapper">
+						<h3 class="footer__list-title">ПРИЄДНУЙТЕСЬ</h3>
+						<ul class="footer__list">
+							<li class="footer__list-item">
+								<a href="" class="footer__list-link animation"
+									><svg class="footer__list-icon">
+										<use
+											href="./images/symbol-defs.svg#icon-instagram"
+										></use></svg
+								></a>
+							</li>
+							<li class="footer__list-item">
+								<a href="" class="footer__list-link animation"
+									><svg class="footer__list-icon">
+										<use
+											href="./images/symbol-defs.svg#icon-twitter"
+										></use></svg
+								></a>
+							</li>
+							<li class="footer__list-item">
+								<a href="" class="footer__list-link animation"
+									><svg class="footer__list-icon">
+										<use
+											href="./images/symbol-defs.svg#icon-facebook"
+										></use></svg
+								></a>
+							</li>
+							<li class="footer__list-item">
+								<a href="" class="footer__list-link animation"
+									><svg class="footer__list-icon">
+										<use
+											href="./images/symbol-defs.svg#icon-linkedin"
+										></use></svg
+								></a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer__form-wrapper">
+					<h3 class="footer__form-title">Підпишіться на розсилку</h3>
+					<form class="footer__form">
+						<label class="footer__form-label">
+							<input
+								type="email"
+								class="footer__form-input"
+								placeholder="E-mail"
+							/>
+						</label>
+						<button type="submit" class="footer__form-button">
+							Підписатися
+							<svg class="footer__form-icon">
+								<use href="./images/symbol-defs.svg#icon-send"></use>
+							</svg>
+						</button>
+					</form>
+				</div>
+			</div>
+		</footer>
+		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+		<script>
+			AOS.init();
+		</script>
+	</body>
+</html>

@@ -1,0 +1,268 @@
+@use '../utils/variables' as *;
+@use '../utils/placeholders' as *;
+@use '../utils/mixins' as *;
+@use '../utils/fonts' as *;
+
+.menu-toggle {
+	display: none;
+}
+
+.menu__container {
+	display: none;
+}
+
+.header {
+	padding-top: 26px;
+	padding-bottom: 26px;
+	max-height: 80px;
+	border-bottom: 1px solid;
+	border-bottom-color: $item-border;
+
+	&__navigation-list {
+			display: flex;
+			margin-left: 88px;
+			margin-right: 92px;
+			column-gap: 51px;
+		}
+
+	&__navigation-link {
+		display: flex;
+		color: #212121;
+		font-size: 14px;
+		position: relative;
+
+		&.active::after {
+			content: "";
+			position: absolute;
+			bottom: -29px;
+			left: 0;
+			width: 100%;
+			height: 3px;
+			border-radius: 4px;
+			background-color: $brand-color;
+			animation: animate125 3000ms infinite 1000ms;
+		}
+
+		&:hover {
+			color: $brand-color;
+			transition-property: color;
+			transition-duration: 250ms;
+			transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+			transition-delay: 0;
+		}
+	}
+
+	@keyframes animate125 {
+		0% {
+			transform: scale(1);
+		}
+
+		50% {
+			transform: scale(1.25);
+		}
+
+		100% {
+			transform: scale(1);
+		}
+	}
+
+	&__list {
+		display: flex;
+		flex-direction: column;
+		flex-wrap:wrap;
+		align-items: center;
+	}
+
+	&__item {
+		column-gap: 10px;
+
+		&:hover {
+			fill: $brand-color;
+			transition-property: fill;
+			transition-duration: 250ms;
+			transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+			transition-delay: 0;
+		}
+	}
+
+	&__link {
+		color: #757575;
+		margin-left: 10px;
+		font-size: 14px;
+		font-weight: 500;
+
+		&:hover {
+			color: $brand-color;
+			transition-property: color;
+			transition-duration: 250ms;
+			transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+			transition-delay: 0;
+		}
+	}
+
+	&__logo {
+		display: flex;
+		font-family: "Raleway", sans-serif;
+		font-size: 24px;
+		font-weight: 700;
+		color: #000;
+	}
+
+	&-web {
+		color: $brand-color;
+	}
+
+	&__wrapper {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	&__icon {
+		height: 10px;
+		width: 16px;
+	}
+
+	&__phone {
+		width: 10px;
+	}
+
+}
+
+@media (max-width: 1199px) {
+
+}
+
+@media (max-width: 767px) {
+	.header {
+		padding-top: 17px;
+		padding-bottom: 17px;
+
+		&__navigation-list {
+			display: none;
+		}
+
+		&__list {
+			display: none;
+		}
+
+		&-modal-close:hover,
+		&-modal-close:focus {
+ 			fill: #2196F3;
+		}
+	}
+
+	.menu {
+		display: flex;
+		padding: 0;
+		margin: 0;
+		list-style: none;
+
+		&__container {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100vw;
+			height: 100vh;
+			padding: 32px;
+			background-color: #fff;
+			z-index: 999;
+
+			transform: translateX(100%);
+
+
+			&.is-open {
+				transform: translateX(0);
+			}
+
+			& .menu-toggle {
+				position: absolute;
+				top: 15px;
+				right: 15px;
+				color: #000;
+			}
+		}
+
+		&__navigation-list {
+			margin-top: 30px;
+			margin-bottom: 306px;
+
+			& li {
+				text-decoration: none;
+				margin-bottom: 32px;
+
+				& a {
+					color: #212121;
+					font-size: 40px;
+					font-weight: 500;
+
+					&:hover {
+						color: #2196F3;
+					}
+				}
+			}
+		}
+
+		&-phone {
+			color: #2196F3;
+			font-size: 34px;
+			font-weight: 500;
+		}
+
+		&-email {
+			color: #757575;
+			font-size: 24px;
+			font-weight: 500;
+		}
+
+		&__contact-list{
+			margin-bottom: 64px;
+
+			& li:first-child {
+				margin-bottom: 32px;
+			}
+		}
+
+		&__social-list {
+			display: flex;
+			flex-wrap: wrap;
+
+			& li {
+				padding-left: 10px;
+				padding-right: 10px;
+
+				&:first-child {
+					padding-left: 0;
+				}
+
+				&:not(:last-child) {
+					border-right: 1px solid #757575;
+				}
+			}
+		}
+
+		&__social-name {
+			color: #2196F3;
+			font-size: 18px;
+			font-weight: 500;
+		}
+
+		&-toggle {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			margin: 0;
+			padding: 0;
+			background-color: transparent;
+			cursor: pointer;
+			border: none;
+			border-radius: 50%;
+			outline: none;
+		}
+	}
+}
+
+.js-close-menu {
+	height: 30px;
+	width: 30px;
+}
